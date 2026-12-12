@@ -1,0 +1,16 @@
+Doctor,Specialty,Recommended_for,Hospital,City,Latitude,Longitude,Contact
+Dr. Arjun,Neurosurgeon,meningioma,Demo Neuro Care,Mysuru,12.2958,76.6394,8529637415
+Dr. Priya,Neurosurgeon,meningioma,Demo Brain Hospital,Mangaluru,12.9141,74.8560,1236547895
+Dr. Kiran,Neuro-oncologist,glioma,Demo Cancer Centre,Mangaluru,12.9141,74.8560,8521479637
+Dr. Ananya,Neuro-oncologist,glioma,Demo Medical Centre,Hassan,13.0033,76.1004,9876543219
+Dr. Rahul,Endocrinologist,pituitary,Demo Endocrine Centre,Mysuru,12.2958,76.6394,9512634876
+Dr. Sneha Kulkarni,Endocrinologist,pituitary,Demo Health Centre,Mangaluru,12.9141,74.8560,3578692146
+Dr. Vikram,Neurosurgeon,meningioma,Demo Specialty Hospital,Hassan,13.0033,76.1004,5698231478
+Dr. Pooja Nair,Neuro-oncologist,glioma,Demo Brain Institute,Shivamogga,13.9299,75.5681,2684357916
+Dr. Abhishek,Neurosurgeon,meningioma,Demo Neuro Institute,Shivamogga,13.9299,75.5681,2365897413
+Dr. Divya,Endocrinologist,pituitary,Demo Medical Hospital,Tumakuru,13.3379,77.1173,3216987549
+Dr. Aishwarya,Neurosurgeon,meningioma,Demo Brain Centre,Udupi,13.3409,74.7421,6543219874
+Dr. Karthik,Neuro-oncologist,glioma,Demo Care Hospital,Udupi,13.3409,74.7421,9632587428
+Dr. Kavya,Endocrinologist,pituitary,Demo Specialty Centre,Hassan,13.0033,76.1004,9632586398
+Dr. Sushmitha,Neurosurgeon,meningioma,Demo Health Hospital,Bengaluru,15.8497,74.4977,3256985632
+Dr. Sharath,Neuro-oncologist,glioma,Demo Brain Care,Bengaluru,15.8497,74.4977,3692581479
